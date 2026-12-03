@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-03
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -29,5 +31,6 @@ the notes of the version's GitHub Release.
   restart when it may not have landed (the guide lists when it can fail).
 - "Test the connection" button, docs in English and French, cover image.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-komfovent/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-komfovent/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/LM1LC3N7/gladys-komfovent/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-komfovent/releases/tag/v0.1.1
