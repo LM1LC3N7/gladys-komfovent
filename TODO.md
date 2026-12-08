@@ -149,3 +149,4 @@ up to date at the end of every milestone.
 - **Not done**: scenes, widgets, setpoints, schedules, clock, alarm and
   filter resets, ECO/AUTO writes, panel 2, air flows, energy counters,
   Bluetooth (none).
+- 2026-12-08 — Logo: permitted; header logo of https://www.komfovent.com/en (inline SVG symbol of the page, filled with the header colour #005399, saved to assets/logo.svg); the site has no terms, legal notice, brand or press page (only a privacy policy, https://www.komfovent.com/en/page/privacy-policy, no clause on marks); company read there: Komfovent UAB (the site states no trademark owner).

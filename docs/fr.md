@@ -144,3 +144,5 @@ pas). Deux centrales du même type ne se distinguent pas.
 Elle ne met jamais à jour le micrologiciel, ne règle ni l’horloge, ni les
 consignes, ni les plannings, n’acquitte pas les alarmes et ne remet pas à
 zéro le compteur des filtres.
+
+Komfovent et son logo sont des marques de Komfovent UAB. Cette intégration est non officielle, sans lien avec Komfovent UAB ni approuvée par Komfovent UAB.

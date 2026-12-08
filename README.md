@@ -76,3 +76,5 @@ Register map ported from [hass-komfovent](https://github.com/lnagel/hass-komfove
 (MIT) and checked against Komfovent's Modbus manuals; see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). This integration is
 licensed under the Apache License 2.0 ([LICENSE](LICENSE)).
+
+Komfovent and its logo are trademarks of Komfovent UAB. This integration is unofficial and is not affiliated with, endorsed or sponsored by Komfovent UAB.

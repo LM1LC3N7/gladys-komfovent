@@ -133,3 +133,5 @@ apart.
 
 It never updates the firmware, never sets the clock, the setpoints or the
 schedules, never resets the alarms nor the filter counter.
+
+Komfovent and its logo are trademarks of Komfovent UAB. This integration is unofficial and is not affiliated with, endorsed or sponsored by Komfovent UAB.
